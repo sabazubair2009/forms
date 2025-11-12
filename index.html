@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form Challenge</title>
+</head>
+<body>
+   <h1>User Registration Form</h1>
+
+    <form action="#" method="post" >
+        <!-- text input -->
+        <label for="fname">First Name:</label><br>
+        <input type="text" id="fname" name="fname"  placeholder="abc"><br><br>
+
+        <label for="lname">Last Name:</label><br>
+        <input type="text" id="lname" name="lname" required placeholder="xyz"><br><br>
+<!-- paasword input -->
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" required><br><br>
+
+        <label for="bio">Bio:</label><br>
+        <textarea id="bio" name="bio" placeholder="Tell us about yourself..."></textarea><br><br>
+<!-- radio buttons -->
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="Male" required>
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="Female" required>
+        <label for="female">Female</label><br><br>
+<!-- checkboxes are used here -->
+        <label>Interests:</label><br>
+        <input type="checkbox" id="music" name="interests" value="Music">
+        <label for="music">Music</label><br>
+        <input type="checkbox" id="sports" name="interests" value="Sports">
+        <label for="sports">Sports</label><br>
+        <input type="checkbox" id="reading" name="interests" value="Reading">
+        <label for="reading">Reading</label><br><br>
+
+        <label for="country">Country:</label><br>
+        <select id="country" name="country" required>
+            <option value="">Select Country</option>
+            <option value="United States">United States</option>
+            <option value="Canada">Canada</option>
+            <option value="Australia">Australia</option>
+            <option value="Others">Others</option>
+        </select><br><br>
+
+        <label for="color">Preferred Colors:</label><br>
+        <input type="color" id="color" name="color"><br><br>
+
+        <label for="profile">Profile Picture:</label><br>
+        <input type="file" id="profile" name="profile" accept="image/*"><br><br>
+
+        <label for="birthdate">Birthdate:</label><br>
+        <input type="date" id="birthdate" name="birthdate" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required placeholder="example@email.com"><br><br>
+
+        <label for="website">Website:</label><br>
+        <input type="url" id="website" name="website" placeholder="https://example.com"><br><br>
+
+        <label for="search">Search:</label><br>
+        <input type="search" id="search" name="search" placeholder="search here"><br><br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+</body>
+</html>
+
+
+
+</body>
+</html>
